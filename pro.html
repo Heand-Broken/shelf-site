@@ -1,171 +1,128 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Shelf Pro — 计划中 / planned</title>
-    <meta name="description" content="Shelf Pro: one-time purchase, still local-first. Full-text index, linked-note export, encrypted local backup." />
-    <style>
-      :root {
-        --bg: #fbfaf7;
-        --surface: #fff;
-        --ink: #23231f;
-        --ink2: #5f5e5a;
-        --ink3: #918e85;
-        --line: rgba(35, 35, 31, 0.13);
-        --accent: #b1741a;
-        --serif: Georgia, "Songti SC", "Noto Serif CJK SC", serif;
-        --sans: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      }
-      * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font: 400 15px/1.75 var(--sans);
-        -webkit-font-smoothing: antialiased;
-      }
-      .wrap { max-width: 700px; margin: 0 auto; padding: 70px 26px 90px; }
-      .back { font-size: 13px; display: inline-block; margin-bottom: 26px; color: var(--ink3); text-decoration: none; }
-      h1 {
-        font-family: var(--serif);
-        font-size: 32px;
-        font-weight: 500;
-        line-height: 1.25;
-        margin: 0 0 8px;
-        letter-spacing: -0.015em;
-      }
-      .meta { font-size: 12.5px; color: var(--ink3); margin: 0 0 40px; }
-      h2 {
-        font-family: var(--serif);
-        font-size: 19px;
-        font-weight: 500;
-        margin: 40px 0 10px;
-      }
-      p, li { color: var(--ink2); }
-      ul { padding-left: 20px; }
-      li { margin-bottom: 8px; }
-      strong { color: var(--ink); font-weight: 500; }
-      .note {
-        border-left: 2px solid var(--accent);
-        padding: 2px 0 2px 14px;
-        margin: 22px 0;
-        font-size: 14px;
-        color: var(--ink2);
-      }
-      .price {
-        display: inline-block;
-        border: 0.5px solid var(--line);
-        border-radius: 10px;
-        padding: 14px 18px;
-        background: var(--surface);
-        margin: 4px 0 8px;
-      }
-      .price b { font-family: var(--serif); font-size: 24px; font-weight: 500; color: var(--ink); }
-      .price span { font-size: 13px; color: var(--ink3); display: block; margin-top: 3px; }
-      .cta {
-        display: inline-block;
-        margin-top: 10px;
-        background: var(--ink);
-        color: var(--bg);
-        text-decoration: none;
-        font-size: 13.5px;
-        padding: 9px 20px;
-        border-radius: 8px;
-      }
-      hr { border: none; border-top: 0.5px solid var(--line); margin: 46px 0 34px; }
-      .en h1 { font-size: 26px; }
-      footer { margin-top: 60px; font-size: 12.5px; color: var(--ink3); }
-      a { color: var(--accent); }
-    </style>
-  </head>
-  <body>
-    <div class="wrap">
-      <a class="back" href="./index.html">← Shelf</a>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shelf Pro — 一次性买断</title>
+<meta name="description" content="Shelf Pro: a one-time purchase that adds encrypted local backup. No subscription, no account, no server." />
+<style>
+  :root{--bg:#fbfaf7;--surface:#fff;--ink:#23231f;--ink2:#5f5e5a;--ink3:#918e85;--line:rgba(35,35,31,.13);--accent:#b1741a;--serif:Georgia,"Songti SC","Noto Serif CJK SC",serif;--sans:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:70px 26px 90px}
+  .back{font-size:13px;display:inline-block;margin-bottom:26px;color:var(--ink3);text-decoration:none}
+  h1{font-family:var(--serif);font-size:34px;font-weight:500;line-height:1.25;margin:0 0 8px;letter-spacing:-.015em}
+  h2{font-family:var(--serif);font-size:19px;font-weight:500;margin:40px 0 10px}
+  .meta{font-size:12.5px;color:var(--ink3);margin:0 0 34px}
+  p,li{color:var(--ink2)}ul{padding-left:20px}li{margin-bottom:8px}
+  strong{color:var(--ink);font-weight:500}
+  .note{border-left:2px solid var(--accent);padding:2px 0 2px 14px;margin:22px 0;font-size:14px;color:var(--ink2)}
+  .price{display:inline-block;border:.5px solid var(--line);border-radius:10px;padding:14px 18px;background:var(--surface);margin:4px 0 8px}
+  .price b{font-family:var(--serif);font-size:24px;font-weight:500;color:var(--ink)}
+  .price span{font-size:13px;color:var(--ink3);display:block;margin-top:3px}
+  .cta{display:inline-block;margin-top:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:13.5px;padding:9px 20px;border-radius:8px}
+  .cta[aria-disabled="true"]{background:var(--ink3);pointer-events:none;opacity:.72}
+  hr{border:none;border-top:.5px solid var(--line);margin:52px 0 40px}
+  .en h1{font-size:27px}
+  footer{margin-top:60px;font-size:12.5px;color:var(--ink3)}
+  a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="./index.html">← Shelf</a>
 
-      <h1>Shelf Pro</h1>
-      <p class="meta">计划中，尚未开放购买 / Planned, not for sale yet</p>
+<h1>Shelf Pro</h1>
+<p class="meta">一次性买断 · 无订阅 · 无账号 · 无服务器</p>
 
-      <h2>会包含什么</h2>
-      <ul>
-        <li><strong>全文索引</strong>：跨库倒排索引，搜索不再每次全表扫描，条目到几万条仍然瞬时返回。</li>
-        <li><strong>双链笔记导出</strong>：把剪藏导出成带双向链接的笔记，而不是一堆孤立文件。</li>
-        <li><strong>本地加密备份</strong>：导出加密包，密钥只在你手里，可以放进任意网盘而不担心被读。</li>
-      </ul>
+<div class="note">
+当前 Pro 只包含<strong>加密本地备份</strong>这一项功能。此前计划页提到的全文索引与双链笔记导出不在本次售卖范围，也不会作为预售承诺。先交付已有的，再决定下一个。
+</div>
 
-      <div class="note">
-        所有 Pro 功能仍然跑在你自己的机器上。没有服务器，没有账号，没有订阅到期后锁住数据这回事。
-        买断的是功能，不是你的数据。
-      </div>
+<h2>免费版包含什么</h2>
+<ul>
+  <li>网页剪藏、干净阅读、标签与收藏、全文搜索；</li>
+  <li>单文件 Markdown、逐篇 ZIP、完整 JSON 导出与书签导入；</li>
+  <li>自带 Key 的 AI 摘要（可选项，Key 只存本机）。</li>
+</ul>
 
-      <h2>定价方向</h2>
-      <div class="price">
-        <b>一次性买断</b>
-        <span>预计 $9–15，最终以正式发布时为准。不做订阅，不做按月计费。</span>
-      </div>
+<h2>Pro 增加什么</h2>
+<ul>
+  <li><strong>加密本地备份</strong>：用你自己的口令把整个书架加密成一个文件，放进任意网盘；导入时用同一个口令恢复。</li>
+  <li>口令只在本机参与 PBKDF2-SHA256（25 万次）派生与 AES-GCM 加密，不保存、不上传。忘记口令无法恢复。</li>
+</ul>
+<p>除此之外没有区别。免费功能不会在升级后被锁住，Pro 也不会因为订阅到期而停止工作。</p>
 
-      <h2>为什么还没开卖</h2>
-      <p>
-        商店版本本身还在审核流程里。在确认真的有人愿意买之前，我不会先去搭一套支付系统——
-        那样做出来大概率是一个没人用的支付页面。
-      </p>
-      <p>
-        顺序是反过来的：先把免费版放出去，看有多少人真的在用、真的会因为缺全文索引而难受，
-        再决定要不要把 Pro 做出来，以及做到什么程度。这条路上有可能的结论是「Pro 不值得做」，
-        那也是一种结果。
-      </p>
+<h2>价格</h2>
+<div class="price"><b>$9.99</b><span>一次性付款，永久有效。不是订阅，没有按月计费。</span></div>
+<a class="cta" id="buy" href="#" aria-disabled="true">结账通道准备中</a>
+<p class="meta">结账由 Paddle 作为记录商户处理，含全球税费与退款管理；卖家是 Shelf 的开发者，不是浏览器商店。</p>
 
-      <h2>想表达兴趣</h2>
-      <p>
-        在仓库开一个 issue 说一声就行，一句话就够，我会在做之前来问你的具体需求：
-        <a href="https://github.com/Heand-Broken/shelf-site/issues">github.com/Heand-Broken/shelf-site/issues</a>
-      </p>
+<h2>购买后怎么激活</h2>
+<ol>
+  <li>付款完成后，你会收到一串许可证密钥。</li>
+  <li>打开扩展 → 设置 → Shelf Pro → 粘贴密钥 → 激活。</li>
+  <li>激活在本机完成，扩展不联网、不建账号、不上报任何数据。</li>
+</ol>
 
-      <hr />
+<h2>退款与条款</h2>
+<p>14 天内可申请退款，详情见 <a href="./terms.html">服务条款与退款政策</a>。许可证是给个人的永久授权；不转让、不共享。扩展本身无法阻止你把密钥发给别人，但那属于违反条款。</p>
 
-      <div class="en">
-        <h1>Shelf Pro</h1>
-        <p class="meta">Planned, not for sale yet</p>
+<h2>常见问答</h2>
+<ul>
+  <li><strong>为什么要收费？</strong>扩展的开发与维护需要成本。一次性买断是为了不引入账号与订阅，不是为了锁住你的数据。</li>
+  <li><strong>我会被追踪吗？</strong>不会。扩展不发起任何网络请求；结账与许可签发发生在扩展之外。</li>
+  <li><strong>以后会加更多 Pro 功能吗？</strong>可能会，但已经买断的用户不需要再付一次。</li>
+</ul>
 
-        <h2>What it would include</h2>
-        <ul>
-          <li><strong>A real full-text index</strong> — an inverted index across the whole library, so search stays instant instead of scanning every entry.</li>
-          <li><strong>Linked-note export</strong> — clip pages into notes with backlinks rather than a folder of loose files.</li>
-          <li><strong>Encrypted local backup</strong> — export an encrypted bundle; the key never leaves your machine, so any cloud drive will do.</li>
-        </ul>
+<hr />
 
-        <div class="note">
-          Everything in Pro still runs on your own machine. No server, no account, and nothing that
-          locks your data behind an expired subscription. You buy features, not your data.
-        </div>
+<div lang="en">
+<h1>Shelf Pro</h1>
+<p class="meta">One-time purchase · no subscription · no account · no server</p>
+<div class="note">
+Pro currently includes <strong>encrypted local backup</strong> only. The full-text index and linked-note export mentioned on the earlier planning page are not part of this sale and are not being sold as pre-orders. Ship what exists first.
+</div>
+<h2>What the free version includes</h2>
+<ul>
+  <li>Clipping, clean reading, tags, stars, and full-text search;</li>
+  <li>One-file Markdown, per-article ZIP, full JSON export, and bookmark import;</li>
+  <li>Optional AI summaries with your own key, stored only on your device.</li>
+</ul>
+<h2>What Pro adds</h2>
+<ul>
+  <li><strong>Encrypted local backup</strong>: encrypt the whole shelf into one file with your own passphrase and restore it anywhere with the same passphrase.</li>
+  <li>The passphrase is used locally for PBKDF2-SHA256 (250k iterations) and AES-GCM. It is never stored or uploaded. A lost passphrase cannot be recovered.</li>
+</ul>
+<p>Nothing else changes. Free features stay free after upgrading, and Pro never stops working because a subscription lapsed.</p>
+<h2>Price</h2>
+<div class="price"><b>$9.99</b><span>One payment, yours forever. No subscription, no monthly billing.</span></div>
+<p class="meta">Checkout is handled by Paddle as merchant of record, including global tax and refunds. The seller is the developer of Shelf, not the browser store.</p>
+<h2>How to activate</h2>
+<ol>
+  <li>After payment you receive a license key.</li>
+  <li>Open the extension → Settings → Shelf Pro → paste the key → Activate.</li>
+  <li>Activation is local. The extension makes no network request, creates no account, and reports nothing.</li>
+</ol>
+<h2>Refunds and terms</h2>
+<p>Refunds are available within 14 days; see the <a href="./terms.html">terms and refund policy</a>. A license is a perpetual personal grant; it is not transferable or shareable. The extension cannot technically stop you from sharing a key, but doing so violates the terms.</p>
+<h2>FAQ</h2>
+<ul>
+  <li><strong>Why charge at all?</strong> Development and maintenance cost time. A one-time purchase avoids accounts and subscriptions, and never locks your data.</li>
+  <li><strong>Am I tracked?</strong> No. The extension makes no network requests; checkout and license issuance happen outside it.</li>
+  <li><strong>Will Pro gain more features?</strong> Possibly. Buyers will not pay again for them.</li>
+</ul>
+</div>
 
-        <h2>Where the price is heading</h2>
-        <div class="price">
-          <b>One-time purchase</b>
-          <span>Expected $9–15, final price set at launch. No subscription, no monthly billing.</span>
-        </div>
-
-        <h2>Why it is not for sale yet</h2>
-        <p>
-          The free version is still going through store review. I am not going to build a payment
-          system before there is any evidence that anyone would pay for it — the likely result of
-          doing it in the other order is a checkout page nobody uses.
-        </p>
-        <p>
-          The order is: ship the free version, see how many people actually use it and how many
-          actually need a full-text index, then decide whether Pro is worth building and how far
-          to take it. "Pro is not worth building" is a possible outcome of that, and a fine one.
-        </p>
-
-        <h2>Say you are interested</h2>
-        <p>
-          Open an issue on the repository — one line is enough. I will ask what you actually need
-          before building any of it:
-          <a href="https://github.com/Heand-Broken/shelf-site/issues">github.com/Heand-Broken/shelf-site/issues</a>
-        </p>
-      </div>
-
-      <footer>Shelf · 本地优先 / Local-first · 数据始终在你手上</footer>
-    </div>
-  </body>
+<footer>Shelf · 本地优先 / Local-first · 数据始终在你手上</footer>
+</div>
+<script>
+  const CHECKOUT_URL = '';
+  const buy = document.getElementById('buy');
+  if (CHECKOUT_URL) {
+    buy.href = CHECKOUT_URL;
+    buy.removeAttribute('aria-disabled');
+    buy.textContent = 'Buy Pro · $9.99';
+  }
+</script>
+</body>
 </html>
